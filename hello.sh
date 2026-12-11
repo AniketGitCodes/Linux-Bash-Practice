@@ -1,10 +1,11 @@
 #!/bin/bash
 
-# Linuc Bash Practice 
+# Linux Bash Practice 
 
 echo "=============================================================="
 echo "Hello DevOps"
 echo "Date: $(date)"
 echo "User: $(whoami)"
+echo "Welcome To Devops Journey"
 echo "=============================================================="
 
